@@ -175,50 +175,57 @@
 
 # basic calculator
 
-flag = True
+# flag = True
 
-while flag:
-    num1 = int(input("Enter number 1: "))
-    num2 = int(input("Enter number 2: "))
+# while flag:
+#     num1 = int(input("Enter number 1: "))
+#     num2 = int(input("Enter number 2: "))
 
-    op = input("enter the operator:")
+#     op = input("enter the operator:")
 
-    if op == "+":
-        print(num1+num2)
+#     if op == "+":
+#         print(num1+num2)
 
-    elif op == "-":
-        print(num1-num2)
+#     elif op == "-":
+#         print(num1-num2)
 
-    elif op == "*":    
-        print(num2*num1)
+#     elif op == "*":    
+#         print(num2*num1)
 
-    elif op == "/":
+#     elif op == "/":
 
-        if num2 == 0:
-            print("invalid division")
-            while num2 == 0:
-                num2 = int(input("enter number 2 again: "))
+#         if num2 == 0:
+#             print("invalid division")
+#             while num2 == 0:
+#                 num2 = int(input("enter number 2 again: "))
 
-        print(num1/num2)
+#         print(num1/num2)
 
-    elif op == "%":
-        if num2 == 0:
-            print("invalid modulo")
-            while num2 == 0:
-                num2 = int(input("enter number 2 again: "))
+#     elif op == "%":
+#         if num2 == 0:
+#             print("invalid modulo")
+#             while num2 == 0:
+#                 num2 = int(input("enter number 2 again: "))
 
-        print(num1%num2)
+#         print(num1%num2)
 
-    elif op == "**":
-        print(num1**num2)
+#     elif op == "**":
+#         print(num1**num2)
 
-    else:
-        print("Invalid operator")
+#     else:
+#         print("Invalid operator")
 
-    user = input("do you wan to continue more calculation? ")
+#     user = input("do you wan to continue more calculation? ")
 
-    if user.lower() == "no":
-       flag = False 
+#     if user.lower() == "no":
+#        flag = False 
 
-print("calculation ended")
+# print("calculation ended")
+
+
+
+
+
+
+
 
