@@ -227,5 +227,70 @@
 
 
 
+n = int(input("enter the number: "))
+
+is_prime = True
+
+if n<=1:
+    is_prime = False
+else:
+    for i in range(2, n):
+        if n%i == 0:
+            is_prime = False
+            break
+
+if is_prime:
+    print(n, "is a prime number")
+else:
+    print(n, "is not a prime number")
+
+cnt1 = sum = 0
+prime = []
+
+for i in range(2, n+1):
+
+    flag = True
+
+    for j in range(2,i):
+        if i % j == 0:
+            flag = False
+            break
+
+    if flag:    
+        cnt1 += 1
+        sum += i
+        prime.append(i)
+
+print("total number of prime: ", cnt1)
+
+print("sum of prime: ", sum)
+
+print("prime numbers are: ")
+print(prime)
+
+
+factor = []
+
+factor_sum = 0
+
+for i in range(1, n+1):
+    if n % i == 0:
+        factor.append(i)
+
+        if i != n:
+            factor_sum += i
+
+print("factors of ", n ," are:")
+print(factor)
+
+if factor_sum == n:
+    print(n, "is a prefect number")
+else:
+    print(n, "is not a perfect number")
+    
+
+
+
+
 
 
