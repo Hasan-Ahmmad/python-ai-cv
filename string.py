@@ -33,25 +33,81 @@
 
 # substring operation
 
-a = input("Enter the string: ")
+# a = input("Enter the string: ")
 
-L = int(input("first integer:"))
+# L = int(input("first integer:"))
 
-R = int(input("Seconf integer:"))
+# R = int(input("Seconf integer:"))
 
-b = a[L:R]
+# b = a[L:R]
 
-print("substring from l to r:", b)
+# print("substring from l to r:", b)
 
-print("first three char:", a[:3])
+# print("first three char:", a[:3])
 
-print('last three char:', a[-3:])
+# print('last three char:', a[-3:])
 
-c = a[::-1]
+# c = a[::-1]
 
-print("reverse string:", c)
+# print("reverse string:", c)
 
-d = a[::2]
+# d = a[::2]
 
-print(d)
+# print(d)
+
+
+
+
+
+
+# text analyzer
+
+a = input("Enter the sentence: ")
+
+print("Number of char including space:", len(a))
+
+word = a.split()
+
+print("Number of word:", len(word))
+
+
+dgt = low = high = vowel = consonant = space = 0
+
+for i in range(len(a)):
+
+    if a[i].isdigit():
+        dgt += 1
+    
+    elif a[i].islower():
+        low += 1
+        if a[i] in 'aeiou':
+            vowel += 1
+        else:
+            consonant += 1
+    elif a[i].isupper():
+        high += 1   
+        if a[i].lower() in 'aeiou':
+            vowel += 1
+        else:
+            consonant += 1  
+    elif a[i] == " ":
+        space += 1
+
+a = a.replace(" ", "")
+
+print("number of char excluding space:", len(a))
+
+print("Number of digit:", dgt)
+
+print("Number of vowel:", vowel)
+
+print("Number of consonant:", consonant)
+
+print("Upper case letter: ", high)
+
+print("Lower case letter:", low)
+
+print("Number of sapce:", space)
+
+
 
