@@ -62,52 +62,92 @@
 
 # text analyzer
 
-a = input("Enter the sentence: ")
+# a = input("Enter the sentence: ")
 
-print("Number of char including space:", len(a))
+# print("Number of char including space:", len(a))
 
-word = a.split()
+# word = a.split()
 
-print("Number of word:", len(word))
+# print("Number of word:", len(word))
 
 
-dgt = low = high = vowel = consonant = space = 0
+# dgt = low = high = vowel = consonant = space = 0
 
-for i in range(len(a)):
+# for i in range(len(a)):
 
-    if a[i].isdigit():
-        dgt += 1
+#     if a[i].isdigit():
+#         dgt += 1
     
-    elif a[i].islower():
-        low += 1
-        if a[i] in 'aeiou':
-            vowel += 1
-        else:
-            consonant += 1
-    elif a[i].isupper():
-        high += 1   
-        if a[i].lower() in 'aeiou':
-            vowel += 1
-        else:
-            consonant += 1  
-    elif a[i] == " ":
-        space += 1
+#     elif a[i].islower():
+#         low += 1
+#         if a[i] in 'aeiou':
+#             vowel += 1
+#         else:
+#             consonant += 1
+#     elif a[i].isupper():
+#         high += 1   
+#         if a[i].lower() in 'aeiou':
+#             vowel += 1
+#         else:
+#             consonant += 1  
+#     elif a[i] == " ":
+#         space += 1
 
-a = a.replace(" ", "")
+# a = a.replace(" ", "")
 
-print("number of char excluding space:", len(a))
+# print("number of char excluding space:", len(a))
 
-print("Number of digit:", dgt)
+# print("Number of digit:", dgt)
 
-print("Number of vowel:", vowel)
+# print("Number of vowel:", vowel)
 
-print("Number of consonant:", consonant)
+# print("Number of consonant:", consonant)
 
-print("Upper case letter: ", high)
+# print("Upper case letter: ", high)
 
-print("Lower case letter:", low)
+# print("Lower case letter:", low)
 
-print("Number of sapce:", space)
+# print("Number of sapce:", space)
+
+
+
+
+
+
+
+# reverse and palindrome cheak
+
+s = input("Enter the string: ")
+
+slice_reverse = s[::-1]
+
+print("string reverse using slicing:", slice_reverse)
+
+loop_reverse = ""
+
+for i in range(len(s)-1, -1, -1):
+    loop_reverse += s[i]
+
+print("reverse using loop:", loop_reverse)
+
+cpy = s.lower().replace(" ", "")
+
+flag = True
+
+for i in range(len(cpy)//2):
+    if cpy[i] != cpy[len(cpy)-1-i]:
+        flag = False
+        break
+
+if flag:
+    print(s, ", is a palindrome")
+else:
+    print(s, ", is not a palindrome")    
+
+
+
+
+
 
 
 
