@@ -295,27 +295,77 @@
 
 # number guessing game
 
-n = 57
-attempt = 0
-for i in range(7):
+# n = 57
+# attempt = 0
+# for i in range(7):
 
-    num = int(input("enter you guessed number:"))
+#     num = int(input("enter you guessed number:"))
 
-    attempt = i+1
+#     attempt = i+1
 
-    if num == n:
-        print("OMG! it's ", num)
-        break
-    elif num > n:
-        print("Too high, guess again")
-    elif num < n:
-        print("Too low. Guess again")
+#     if num == n:
+#         print("OMG! it's ", num)
+#         break
+#     elif num > n:
+#         print("Too high, guess again")
+#     elif num < n:
+#         print("Too low. Guess again")
     
 
 
-print("your attempt number: ", attempt)
-if attempt == 7:
-    print("The nbumber is: ", n)
+# print("your attempt number: ", attempt)
+# if attempt == 7:
+#     print("The nbumber is: ", n)
+
+
+
+
+
+
+# electricity bill
+
+name = input("enter your name: ")
+
+unit = int(input("enter your used units: "))
+
+while unit < 1:
+    print("enter valid unit please! ")
+    unit = int(input())
+
+bil = 0
+
+if unit <= 100:
+    bil += unit * 5
+elif unit <= 200:
+    bil += 100 * 5
+    bil += (unit-100)*7
+elif unit <= 300:
+    bil += 100 * 5
+    bil += 100 * 7
+    bil += (unit-200) * 10
+else:
+    bil += 100 * 5
+    bil += 100 * 7
+    bil += 100 * 10
+    bil += (unit-300) * 12
+
+extra_charge = 0
+
+if bil>2000:
+    extra_charge = bil*(0.05)
+    bil += extra_charge
+
+print("Name:", name)
+
+print("Consumed unit:", unit)
+
+print("Total bill:", bil)
+
+if extra_charge > 0:
+    print("Added extra 5% :", extra_charge)
+
+
+
 
 
 
