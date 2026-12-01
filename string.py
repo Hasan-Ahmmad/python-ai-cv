@@ -153,47 +153,89 @@
 
 # character frequency counting
 
-s = input("enter the string: ")
+# s = input("enter the string: ")
 
-s = s.lower().replace(" ", "")
+# s = s.lower().replace(" ", "")
 
-fre = [0] * 26
+# fre = [0] * 26
 
-for i in range(len(s)):
+# for i in range(len(s)):
 
-    if s[i].isalpha():
+#     if s[i].isalpha():
 
-        index = ord(s[i]) - ord('a')
-        fre[index] += 1 
+#         index = ord(s[i]) - ord('a')
+#         fre[index] += 1 
 
-for i in range(26):
+# for i in range(26):
 
-    if fre[i] > 0:
+#     if fre[i] > 0:
 
-        ch = chr(i + ord('a'))
+#         ch = chr(i + ord('a'))
 
-        print(ch, "=", fre[i])
+#         print(ch, "=", fre[i])
 
-max_fre = 0
-max_char = ""
+# max_fre = 0
+# max_char = ""
 
-min_fre = float('inf')
-min_char = ""
+# min_fre = float('inf')
+# min_char = ""
 
-for i in range(26):
-    if max_fre < fre[i]:
-        max_fre = fre[i]
-        max_char = chr(i + ord('a'))
+# for i in range(26):
+#     if max_fre < fre[i]:
+#         max_fre = fre[i]
+#         max_char = chr(i + ord('a'))
 
-    if fre[i] > 0 and min_fre >= fre[i]:
-        min_fre = fre[i]
-        min_char = chr(i + ord('a'))
+#     if fre[i] > 0 and min_fre >= fre[i]:
+#         min_fre = fre[i]
+#         min_char = chr(i + ord('a'))
 
 
-print(max_char, "has maximum frequency with:", max_fre)
+# print(max_char, "has maximum frequency with:", max_fre)
 
-print(min_char, "has minimum frequency with:", min_fre)
+# print(min_char, "has minimum frequency with:", min_fre)
 
+
+
+
+
+
+
+
+
+# word manipulation
+
+sentence = input("Enter the sentence: ")
+
+word = sentence.split()
+
+for i in word:
+    print(i)
+
+max_word = min_word = word[0]
+
+for i in word:
+    if len(i) > len(max_word):
+        max_word = i
+
+    if len(i) < len(min_word):
+        min_word = i
+
+print("Number of words:", len(word))
+
+print("Longest word:", max_word)
+
+print("Shortest word:", min_word)
+
+print("printing reverse order:")
+
+# for i in range(len(word)-1, -1, -1):
+#     print(word[i])
+
+# for i in word[::-1]:
+#     print(i)
+
+for i in reversed(word):
+    print(i)
 
 
 
