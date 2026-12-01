@@ -117,34 +117,82 @@
 
 # reverse and palindrome cheak
 
-s = input("Enter the string: ")
+# s = input("Enter the string: ")
 
-slice_reverse = s[::-1]
+# slice_reverse = s[::-1]
 
-print("string reverse using slicing:", slice_reverse)
+# print("string reverse using slicing:", slice_reverse)
 
-loop_reverse = ""
+# loop_reverse = ""
 
-for i in range(len(s)-1, -1, -1):
-    loop_reverse += s[i]
+# for i in range(len(s)-1, -1, -1):
+#     loop_reverse += s[i]
 
-print("reverse using loop:", loop_reverse)
+# print("reverse using loop:", loop_reverse)
 
-cpy = s.lower().replace(" ", "")
+# cpy = s.lower().replace(" ", "")
 
-flag = True
+# flag = True
 
-for i in range(len(cpy)//2):
-    if cpy[i] != cpy[len(cpy)-1-i]:
-        flag = False
-        break
+# for i in range(len(cpy)//2):
+#     if cpy[i] != cpy[len(cpy)-1-i]:
+#         flag = False
+#         break
 
-if flag:
-    print(s, ", is a palindrome")
-else:
-    print(s, ", is not a palindrome")    
+# if flag:
+#     print(s, ", is a palindrome")
+# else:
+#     print(s, ", is not a palindrome")    
 
 
+
+
+
+
+
+
+# character frequency counting
+
+s = input("enter the string: ")
+
+s = s.lower().replace(" ", "")
+
+fre = [0] * 26
+
+for i in range(len(s)):
+
+    if s[i].isalpha():
+
+        index = ord(s[i]) - ord('a')
+        fre[index] += 1 
+
+for i in range(26):
+
+    if fre[i] > 0:
+
+        ch = chr(i + ord('a'))
+
+        print(ch, "=", fre[i])
+
+max_fre = 0
+max_char = ""
+
+min_fre = float('inf')
+min_char = ""
+
+for i in range(26):
+    if max_fre < fre[i]:
+        max_fre = fre[i]
+        max_char = chr(i + ord('a'))
+
+    if fre[i] > 0 and min_fre >= fre[i]:
+        min_fre = fre[i]
+        min_char = chr(i + ord('a'))
+
+
+print(max_char, "has maximum frequency with:", max_fre)
+
+print(min_char, "has minimum frequency with:", min_fre)
 
 
 
