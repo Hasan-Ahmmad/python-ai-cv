@@ -204,38 +204,136 @@
 
 # word manipulation
 
-sentence = input("Enter the sentence: ")
+# sentence = input("Enter the sentence: ")
 
-word = sentence.split()
+# word = sentence.split()
 
-for i in word:
-    print(i)
-
-max_word = min_word = word[0]
-
-for i in word:
-    if len(i) > len(max_word):
-        max_word = i
-
-    if len(i) < len(min_word):
-        min_word = i
-
-print("Number of words:", len(word))
-
-print("Longest word:", max_word)
-
-print("Shortest word:", min_word)
-
-print("printing reverse order:")
-
-# for i in range(len(word)-1, -1, -1):
-#     print(word[i])
-
-# for i in word[::-1]:
+# for i in word:
 #     print(i)
 
-for i in reversed(word):
-    print(i)
+# max_word = min_word = word[0]
+
+# for i in word:
+#     if len(i) > len(max_word):
+#         max_word = i
+
+#     if len(i) < len(min_word):
+#         min_word = i
+
+# print("Number of words:", len(word))
+
+# print("Longest word:", max_word)
+
+# print("Shortest word:", min_word)
+
+# print("printing reverse order:")
+
+# # for i in range(len(word)-1, -1, -1):
+# #     print(word[i])
+
+# # for i in word[::-1]:
+# #     print(i)
+
+# for i in reversed(word):
+#     print(i)
+
+
+
+
+
+
+
+
+
+# username and password validator
+
+while True:
+
+    name = input("username: ")
+
+    name_valid = True
+
+    if len(name) < 5:
+        print("username must have more than 5 char")
+        name_valid = False
+
+    if " " in name:
+        print("username can not contain space")
+        name_valid = False
+
+    for ch in name:
+        if not (ch.isalnum() or ch == "_"):
+            print("Can contain only underscore or letter or digit")
+            name_valid = False
+            break
+
+    if name_valid:
+        print("username is valid")
+        break
+    else:
+        print("enter the username again: ")
+
+
+j = 5
+
+while j:
+
+    j -= 1
+
+    password = input("enter password: ")
+
+    pass_valid = True
+
+    if len(password)<8:
+        print("password have to be at least 8 char")
+        pass_valid = False
+
+    has_upper = False
+    has_lower = False
+    has_digit = False
+    has_special = False
+    accepted = False
+
+    for ch in password:
+        if ch.isupper():
+            has_upper = True
+        elif ch.islower():
+            has_lower = True
+        elif ch.isdigit():
+            has_digit = True
+        else:
+            has_special = True
+
+    if not has_upper:
+        print("Password have to at least one upper case")
+        pass_valid = False
+
+    if not has_lower:
+        print("password have to at least one lower case")
+        pass_valid = False
+
+    if not has_digit:
+        print("password have to at least one digit")
+        pass_valid = False
+
+    if not has_special:
+        print("password have to at least one special char")
+        pass_valid  = False
+
+    if pass_valid:
+        print("Password is valid")
+        accepted = True
+        break
+    else:
+        if j > 0:
+            print("enter password again: ")
+    
+
+if not accepted:
+    print("too many wrong attempt, try again later")
+
+
+
 
 
 
