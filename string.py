@@ -247,90 +247,124 @@
 
 # username and password validator
 
-while True:
+# while True:
 
-    name = input("username: ")
+#     name = input("username: ")
 
-    name_valid = True
+#     name_valid = True
 
-    if len(name) < 5:
-        print("username must have more than 5 char")
-        name_valid = False
+#     if len(name) < 5:
+#         print("username must have more than 5 char")
+#         name_valid = False
 
-    if " " in name:
-        print("username can not contain space")
-        name_valid = False
+#     if " " in name:
+#         print("username can not contain space")
+#         name_valid = False
 
-    for ch in name:
-        if not (ch.isalnum() or ch == "_"):
-            print("Can contain only underscore or letter or digit")
-            name_valid = False
-            break
+#     for ch in name:
+#         if not (ch.isalnum() or ch == "_"):
+#             print("Can contain only underscore or letter or digit")
+#             name_valid = False
+#             break
 
-    if name_valid:
-        print("username is valid")
-        break
-    else:
-        print("enter the username again: ")
+#     if name_valid:
+#         print("username is valid")
+#         break
+#     else:
+#         print("enter the username again: ")
 
 
-j = 5
+# j = 5
 
-while j:
+# while j:
 
-    j -= 1
+#     j -= 1
 
-    password = input("enter password: ")
+#     password = input("enter password: ")
 
-    pass_valid = True
+#     pass_valid = True
 
-    if len(password)<8:
-        print("password have to be at least 8 char")
-        pass_valid = False
+#     if len(password)<8:
+#         print("password have to be at least 8 char")
+#         pass_valid = False
 
-    has_upper = False
-    has_lower = False
-    has_digit = False
-    has_special = False
-    accepted = False
+#     has_upper = False
+#     has_lower = False
+#     has_digit = False
+#     has_special = False
+#     accepted = False
 
-    for ch in password:
-        if ch.isupper():
-            has_upper = True
-        elif ch.islower():
-            has_lower = True
-        elif ch.isdigit():
-            has_digit = True
-        else:
-            has_special = True
+#     for ch in password:
+#         if ch.isupper():
+#             has_upper = True
+#         elif ch.islower():
+#             has_lower = True
+#         elif ch.isdigit():
+#             has_digit = True
+#         else:
+#             has_special = True
 
-    if not has_upper:
-        print("Password have to at least one upper case")
-        pass_valid = False
+#     if not has_upper:
+#         print("Password have to at least one upper case")
+#         pass_valid = False
 
-    if not has_lower:
-        print("password have to at least one lower case")
-        pass_valid = False
+#     if not has_lower:
+#         print("password have to at least one lower case")
+#         pass_valid = False
 
-    if not has_digit:
-        print("password have to at least one digit")
-        pass_valid = False
+#     if not has_digit:
+#         print("password have to at least one digit")
+#         pass_valid = False
 
-    if not has_special:
-        print("password have to at least one special char")
-        pass_valid  = False
+#     if not has_special:
+#         print("password have to at least one special char")
+#         pass_valid  = False
 
-    if pass_valid:
-        print("Password is valid")
-        accepted = True
-        break
-    else:
-        if j > 0:
-            print("enter password again: ")
+#     if pass_valid:
+#         print("Password is valid")
+#         accepted = True
+#         break
+#     else:
+#         if j > 0:
+#             print("enter password again: ")
     
 
-if not accepted:
-    print("too many wrong attempt, try again later")
+# if not accepted:
+#     print("too many wrong attempt, try again later")
+
+
+
+
+
+
+
+
+
+# replacing word in sentence
+
+sentence = input("enter the sentence: ")
+
+word = input("enter searching word: ")
+
+sub = input("enter replacement word: ")
+
+if word in sentence:
+    print(word, "exist in the sentence")
+
+cnt = sentence.lower().count(word.lower())
+print("occurence:", cnt)
+
+print("first occurence position: ",sentence.find(word))
+
+original = sentence
+
+print("orignal sentence: ")
+print(original)
+
+sentence = sentence.replace(word, sub)
+
+print("after repalcing: ")
+print(sentence)
 
 
 
