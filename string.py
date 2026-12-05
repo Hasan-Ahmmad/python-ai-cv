@@ -245,7 +245,7 @@
 
 
 
-# username and password validator
+## username and password validator
 
 # while True:
 
@@ -340,36 +340,63 @@
 
 
 
-# replacing word in sentence
+# # replacing word in sentence
+
+# sentence = input("enter the sentence: ")
+
+# word = input("enter searching word: ")
+
+# sub = input("enter replacement word: ")
+
+# if word in sentence:
+#     print(word, "exist in the sentence")
+
+# cnt = sentence.lower().count(word.lower())
+# print("occurence:", cnt)
+
+# print("first occurence position: ",sentence.find(word))
+
+# original = sentence
+
+# print("orignal sentence: ")
+# print(original)
+
+# sentence = sentence.replace(word, sub)
+
+# print("after repalcing: ")
+# print(sentence)
+
+
+
+
+
+
+
+
+
+# text formatting 
 
 sentence = input("enter the sentence: ")
 
-word = input("enter searching word: ")
+sentence = " ".join(sentence.split()).title()
 
-sub = input("enter replacement word: ")
-
-if word in sentence:
-    print(word, "exist in the sentence")
-
-cnt = sentence.lower().count(word.lower())
-print("occurence:", cnt)
-
-print("first occurence position: ",sentence.find(word))
-
-original = sentence
-
-print("orignal sentence: ")
-print(original)
-
-sentence = sentence.replace(word, sub)
-
-print("after repalcing: ")
 print(sentence)
 
+print("uppercase: ", sentence.upper())
 
+print("lowercase: ", sentence.lower())
 
+cheak = input("enter the word for cheak: ")
 
+if sentence.lower().startswith(cheak.lower()):
+    print('Sentence start with:', cheak)
+else:
+    print("Sentence dont start with, ", cheak)
 
+if sentence.lower().endswith(cheak.lower()):
+    print("sentence end with, ", cheak)
+else:
+    print("Sentence dont end with, ", cheak)
 
 
 
