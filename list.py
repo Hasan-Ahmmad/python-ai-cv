@@ -110,53 +110,86 @@
 
 
 
-# list analyzer
+# # list analyzer
 
-n = int(input("enter number of elements: "))
+# n = int(input("enter number of elements: "))
 
-a = []
+# a = []
 
-Sum = avg = cnt1 = cnt2 = 0
+# Sum = avg = cnt1 = cnt2 = 0
 
-mx = 0
-mn = float('inf')
+# mx = 0
+# mn = float('inf')
 
-for i in range(n):
-    val = int(input())
-    a.append(val)
+# for i in range(n):
+#     val = int(input())
+#     a.append(val)
 
-    Sum += val
+#     Sum += val
 
-    if val % 2 == 0:
-        cnt1 += 1
-    else:
-        cnt2 += 1
+#     if val % 2 == 0:
+#         cnt1 += 1
+#     else:
+#         cnt2 += 1
 
-    mx = max(val,mx)
-    mn = min(val,mn)
+#     mx = max(val,mx)
+#     mn = min(val,mn)
 
-avg = Sum/len(a)
+# avg = Sum/len(a)
 
-print("the list is below: ")
-print(a)
+# print("the list is below: ")
+# print(a)
 
-print("length of list", len(a))
+# print("length of list", len(a))
 
-print("First element: ", a[0])
+# print("First element: ", a[0])
 
-print("Last element: ", a[-1])
+# print("Last element: ", a[-1])
 
-print("sum of element:", Sum)
+# print("sum of element:", Sum)
 
-print("average value of list:", avg)
+# print("average value of list:", avg)
 
-print("maximum element:", mx)
+# print("maximum element:", mx)
 
-print("minimam element:", mn)
+# print("minimam element:", mn)
 
-print("even:", cnt1)
+# print("even:", cnt1)
 
-print("odd:", cnt2)
+# print("odd:", cnt2)
 
 
 
+
+
+
+
+
+
+
+
+# list modification
+
+num = [10, 20, 30, 40, 50]
+
+num.append(60)
+
+num.insert(1, 15)
+
+num.remove(30)
+
+num[2] = 25
+
+last = num.pop()
+
+print(num)
+
+print("popped element:", last)
+
+idx = int(input("which index want to remove: "))
+
+val = num.pop(idx)
+
+print(num)
+
+print("popped element:", val)
