@@ -1,11 +1,9 @@
-# basics operations
+# # basics operations
 
 # a = [2,3,4,5,67,90]
 
 # Max = Min = a[0] 
-# Sum = 0
-# avg=0
-# cnt1=0
+# Sum = avg = cnt1 = 0
 
 # for x in a:
 #     Max = max(Max, x)
@@ -31,7 +29,10 @@
 
 
 
-# making list distinct
+
+
+
+# # making list distinct
 
 # numbers = [1, 2, 3, 2, 4, 1, 5, 3]
 
@@ -47,7 +48,11 @@
 
 
 
-# finding second largest distinct element
+
+
+
+
+# # finding second largest distinct element
 
 # n = int(input("Enter list size: "))
 
@@ -70,36 +75,88 @@
 
 
 
-# without sorting
 
-n = int(input("Enter list size: "))
 
-number = []
+# # without sorting
+
+# n = int(input("Enter list size: "))
+
+# number = []
+
+# for i in range(n):
+#     x = int(input())
+#     number.append(x)
+
+# a = number[0]
+# b = 0
+
+# for i in range(1,n):
+#     if number[i]>a:
+#         b = a
+#         a = number[i]
+#     elif number[i] > b and number[i] !=a:
+#         b = number[i]    
+
+# if b == 0:
+#     print("No second largest element")
+# else:
+#     print("Second largest element is:", b)
+
+
+
+
+
+
+
+
+
+# list analyzer
+
+n = int(input("enter number of elements: "))
+
+a = []
+
+Sum = avg = cnt1 = cnt2 = 0
+
+mx = 0
+mn = float('inf')
 
 for i in range(n):
-    x = int(input())
-    number.append(x)
+    val = int(input())
+    a.append(val)
 
-a = number[0]
-b = 0
+    Sum += val
 
-for i in range(1,n):
-    if number[i]>a:
-        b = a
-        a = number[i]
-    elif number[i] > b and number[i] !=a:
-        b = number[i]    
+    if val % 2 == 0:
+        cnt1 += 1
+    else:
+        cnt2 += 1
 
-if b == 0:
-    print("No second largest element")
-else:
-    print("Second largest element is:", b)
+    mx = max(val,mx)
+    mn = min(val,mn)
 
+avg = Sum/len(a)
 
+print("the list is below: ")
+print(a)
 
+print("length of list", len(a))
 
+print("First element: ", a[0])
 
+print("Last element: ", a[-1])
 
+print("sum of element:", Sum)
+
+print("average value of list:", avg)
+
+print("maximum element:", mx)
+
+print("minimam element:", mn)
+
+print("even:", cnt1)
+
+print("odd:", cnt2)
 
 
 
