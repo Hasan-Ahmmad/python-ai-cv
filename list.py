@@ -168,28 +168,75 @@
 
 
 
-# list modification
+# # list modification
 
-num = [10, 20, 30, 40, 50]
+# num = [10, 20, 30, 40, 50]
 
-num.append(60)
+# num.append(60)
 
-num.insert(1, 15)
+# num.insert(1, 15)
 
-num.remove(30)
+# num.remove(30)
 
-num[2] = 25
+# num[2] = 25
 
-last = num.pop()
+# last = num.pop()
 
-print(num)
+# print(num)
 
-print("popped element:", last)
+# print("popped element:", last)
 
-idx = int(input("which index want to remove: "))
+# idx = int(input("which index want to remove: "))
 
-val = num.pop(idx)
+# val = num.pop(idx)
 
-print(num)
+# print(num)
 
-print("popped element:", val)
+# print("popped element:", val)
+
+
+
+
+
+
+
+
+
+
+
+# # search and count in list
+
+# n = int(input("number of elements: "))
+
+# num = []
+
+# for i in range(n):
+#     x = int(input())
+#     num.append(x)
+
+# val = int(input("target value: "))
+
+# if val in num:
+#     print(val, "exist in the list")
+# else:
+#     print(val, "dont exist in list")
+
+# print(num.count(val), "time", val, "in the list")
+
+# fre = []
+
+# for i in range(len(num)):
+#     if num[i] == val:
+#         fre.append(i)
+
+# if fre:
+#     print("first occurence index of ", val, "is", fre[0])
+
+#     print("last occurence index of ", val, "is", fre[-1])
+
+#     print("all index: ", end="")
+
+#     for i in fre:
+#         print(i," ", end="")
+
+
