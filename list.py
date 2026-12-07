@@ -240,3 +240,42 @@
 #         print(i," ", end="")
 
 
+
+
+
+
+
+
+
+
+# separate even or odd numbers
+
+n = int(input("number of element: "))
+
+num = []
+
+for i in range(n):
+    x = int(input())
+    num.append(x)
+
+even = []
+odd = []
+
+for i in num:
+    if i % 2 == 0:
+        even.append(i)
+    else:
+        odd.append(i)
+
+print(even)
+
+print(odd)
+
+print("even number:", len(even))
+
+print("odd number:", len(odd))
+
+print("sum of even:", sum(even))
+
+print("sum of odd", sum(odd))
+
