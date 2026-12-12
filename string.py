@@ -1,5 +1,6 @@
 # string operation on sentece
 
+
 # a = input("Enter a sentece: ")
 
 # a = a.strip().lower()
@@ -33,6 +34,7 @@
 
 # substring operation
 
+
 # a = input("Enter the string: ")
 
 # L = int(input("first integer:"))
@@ -61,6 +63,7 @@
 
 
 # text analyzer
+
 
 # a = input("Enter the sentence: ")
 
@@ -117,6 +120,7 @@
 
 # reverse and palindrome cheak
 
+
 # s = input("Enter the string: ")
 
 # slice_reverse = s[::-1]
@@ -152,6 +156,7 @@
 
 
 # character frequency counting
+
 
 # s = input("enter the string: ")
 
@@ -204,6 +209,7 @@
 
 # word manipulation
 
+
 # sentence = input("Enter the sentence: ")
 
 # word = sentence.split()
@@ -246,6 +252,7 @@
 
 
 ## username and password validator
+
 
 # while True:
 
@@ -342,6 +349,7 @@
 
 # # replacing word in sentence
 
+
 # sentence = input("enter the sentence: ")
 
 # word = input("enter searching word: ")
@@ -375,6 +383,7 @@
 
 
 # text formatting 
+
 
 sentence = input("enter the sentence: ")
 

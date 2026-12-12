@@ -248,34 +248,65 @@
 
 
 
-# separate even or odd numbers
+# # separate even or odd numbers
 
-n = int(input("number of element: "))
+# n = int(input("number of element: "))
+
+# num = []
+
+# for i in range(n):
+#     x = int(input())
+#     num.append(x)
+
+# even = []
+# odd = []
+
+# for i in num:
+#     if i % 2 == 0:
+#         even.append(i)
+#     else:
+#         odd.append(i)
+
+# print(even)
+
+# print(odd)
+
+# print("even number:", len(even))
+
+# print("odd number:", len(odd))
+
+# print("sum of even:", sum(even))
+
+# print("sum of odd", sum(odd))
+
+
+
+
+
+
+
+
+
+
+# reverse and rotate list
+
+n = int(input("element number:"))
 
 num = []
 
 for i in range(n):
-    x = int(input())
-    num.append(x)
+    a = int(input())
+    num.append(a)
 
-even = []
-odd = []
+num = num[::-1]
 
-for i in num:
-    if i % 2 == 0:
-        even.append(i)
-    else:
-        odd.append(i)
+# for i in range(n-1, -1, -1):
+#     print(num[i]," ", end="")
+# print()
 
-print(even)
+for i in num[::-1]:
+    print(i, " ", end="")
+print()
 
-print(odd)
 
-print("even number:", len(even))
-
-print("odd number:", len(odd))
-
-print("sum of even:", sum(even))
-
-print("sum of odd", sum(odd))
 
