@@ -329,32 +329,61 @@
 
 
 
-# remove duplicate by preserving order
+# # remove duplicate by preserving order
 
 
-num = [10, 20, 30, 20, 10, 20, 40, 20]
+# num = [10, 20, 30, 20, 10, 20, 40, 20]
 
-unique = []
+# unique = []
 
-for i in num:
-    if i not in unique:
-        unique.append(i)
+# for i in num:
+#     if i not in unique:
+#         unique.append(i)
 
-dup = len(num) - len(unique)
+# dup = len(num) - len(unique)
 
-print("after removing diplicate:")
-print(unique)
+# print("after removing diplicate:")
+# print(unique)
 
-print("Number of duplicate", dup)
-
-
-# using set (does not preserve order)
+# print("Number of duplicate", dup)
 
 
-unq = set(num) 
-
-print(unq)
+# # using set (does not preserve order)
 
 
+# unq = set(num) 
+
+# print(unq)
 
 
+
+
+
+
+
+
+
+
+
+# second largest & second smallest
+
+num = [2, 5, 1, 9, 3, 9, 1]
+
+num.sort()
+
+print("largest:", num[-1])
+
+for i in range(len(num)-2, -1, -1):
+    if num[i] != num[-1]:
+        print("second largest:", num[i])
+        break
+
+print("smallest:", num[0])
+
+for i in range(1,len(num)):
+    if num[i] != num[0]:
+        print("second smallest:", num[i])
+        break
+
+if num[0] == num[-1]:
+    print("No second largest or smallest valuee exist in list")
