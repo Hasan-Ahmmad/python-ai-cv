@@ -298,15 +298,27 @@ for i in range(n):
     a = int(input())
     num.append(a)
 
-num = num[::-1]
+rev = num[::-1]
 
 # for i in range(n-1, -1, -1):
 #     print(num[i]," ", end="")
 # print()
 
-for i in num[::-1]:
+for i in rev[::-1]:
     print(i, " ", end="")
 print()
+
+k = int(input("rotate position:"))
+
+k %= len(num)
+
+right_rotate = num[-k:] + num[:-k]
+
+left_rotate = num[k:] +num[:k]
+
+print(right_rotate)
+
+print(left_rotate)
 
 
 
