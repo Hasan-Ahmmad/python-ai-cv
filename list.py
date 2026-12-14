@@ -288,37 +288,73 @@
 
 
 
-# reverse and rotate list
+# # reverse and rotate list
 
-n = int(input("element number:"))
+# n = int(input("element number:"))
 
-num = []
+# num = []
 
-for i in range(n):
-    a = int(input())
-    num.append(a)
+# for i in range(n):
+#     a = int(input())
+#     num.append(a)
 
-rev = num[::-1]
+# rev = num[::-1]
 
-# for i in range(n-1, -1, -1):
-#     print(num[i]," ", end="")
+# # for i in range(n-1, -1, -1):
+# #     print(num[i]," ", end="")
+# # print()
+
+# for i in rev[::-1]:
+#     print(i, " ", end="")
 # print()
 
-for i in rev[::-1]:
-    print(i, " ", end="")
-print()
+# k = int(input("rotate position:"))
 
-k = int(input("rotate position:"))
+# k %= len(num)
 
-k %= len(num)
+# right_rotate = num[-k:] + num[:-k]
 
-right_rotate = num[-k:] + num[:-k]
+# left_rotate = num[k:] +num[:k]
 
-left_rotate = num[k:] +num[:k]
+# print(right_rotate)
 
-print(right_rotate)
+# print(left_rotate)
 
-print(left_rotate)
+
+
+
+
+
+
+
+
+
+# remove duplicate by preserving order
+
+
+num = [10, 20, 30, 20, 10, 20, 40, 20]
+
+unique = []
+
+for i in num:
+    if i not in unique:
+        unique.append(i)
+
+dup = len(num) - len(unique)
+
+print("after removing diplicate:")
+print(unique)
+
+print("Number of duplicate", dup)
+
+
+# using set (does not preserve order)
+
+
+unq = set(num) 
+
+print(unq)
+
 
 
 
