@@ -369,21 +369,50 @@
 
 num = [2, 5, 1, 9, 3, 9, 1]
 
-num.sort()
+# num.sort()
 
-print("largest:", num[-1])
+# print("largest:", num[-1])
 
-for i in range(len(num)-2, -1, -1):
-    if num[i] != num[-1]:
-        print("second largest:", num[i])
-        break
+# for i in range(len(num)-2, -1, -1):
+#     if num[i] != num[-1]:
+#         print("second largest:", num[i])
+#         break
 
-print("smallest:", num[0])
+# print("smallest:", num[0])
+
+# for i in range(1,len(num)):
+#     if num[i] != num[0]:
+#         print("second smallest:", num[i])
+#         break
+
+# if num[0] == num[-1]:
+#     print("No second largest or smallest valuee exist in list")
+
+
+# without sorting
+
+
+Large1 = num[0]
+Large2 = 0
+
+Small1 = num[0]
+Small2 = float('inf')
 
 for i in range(1,len(num)):
-    if num[i] != num[0]:
-        print("second smallest:", num[i])
-        break
+    if num[i]>Large1:
+        Large2 = Large1
+        Large1 = num[i]
+    elif num[i]>Large2 and num[i] != Large1:
+        Large2 = num[i]
 
-if num[0] == num[-1]:
-    print("No second largest or smallest valuee exist in list")
+    if num[i]<Small1:
+        Small2 = Small1
+        Small1 = num[i]
+    elif num[i]<Small2 and num[i] != Small1:
+        Small2 = num[i]
+
+print("largest:", Large1)
+print("second largest:", Large2)
+
+print("smallest:", Small1)
+print("second smallest:", Small2)
