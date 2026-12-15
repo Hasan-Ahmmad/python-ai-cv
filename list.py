@@ -367,7 +367,7 @@
 
 # second largest & second smallest
 
-num = [2, 5, 1, 9, 3, 9, 1]
+# num = [2, 5, 1, 9, 3, 9, 1]
 
 # num.sort()
 
@@ -392,27 +392,127 @@ num = [2, 5, 1, 9, 3, 9, 1]
 # without sorting
 
 
-Large1 = num[0]
-Large2 = 0
+# Large1 = num[0]
+# Large2 = 0
 
-Small1 = num[0]
-Small2 = float('inf')
+# Small1 = num[0]
+# Small2 = float('inf')
 
-for i in range(1,len(num)):
-    if num[i]>Large1:
-        Large2 = Large1
-        Large1 = num[i]
-    elif num[i]>Large2 and num[i] != Large1:
-        Large2 = num[i]
+# for i in range(1,len(num)):
+#     if num[i]>Large1:
+#         Large2 = Large1
+#         Large1 = num[i]
+#     elif num[i]>Large2 and num[i] != Large1:
+#         Large2 = num[i]
 
-    if num[i]<Small1:
-        Small2 = Small1
-        Small1 = num[i]
-    elif num[i]<Small2 and num[i] != Small1:
-        Small2 = num[i]
+#     if num[i]<Small1:
+#         Small2 = Small1
+#         Small1 = num[i]
+#     elif num[i]<Small2 and num[i] != Small1:
+#         Small2 = num[i]
 
-print("largest:", Large1)
-print("second largest:", Large2)
+# print("largest:", Large1)
+# print("second largest:", Large2)
 
-print("smallest:", Small1)
-print("second smallest:", Small2)
+# print("smallest:", Small1)
+# print("second smallest:", Small2)
+
+
+
+
+
+
+
+
+
+
+# matrix operation using nested loop
+
+
+r = int(input("enter row: "))
+
+c = int(input("enter colomn: "))
+
+num = []
+
+for i in range(r):
+    row = []
+    for j in range(c):
+        x = int(input())
+        row.append(x)
+
+    num.append(row)
+
+total_sum = 0
+
+row_sum = []
+
+colomn_sum = [0] * c
+
+mx = float('-inf')
+
+mn = float('inf')
+
+margin_sum = 0
+
+for i in range(len(num)):
+
+    r_sum = 0
+
+    for j in range(len(num[i])):
+
+        print(num[i][j], end=" ")
+
+        if mn > num[i][j]:
+            mn = num[i][j]
+
+        if mx < num[i][j]:
+            mx = num[i][j]
+
+        if r == c:
+            if i == j:
+                margin_sum += num[i][j]
+
+        r_sum += num[i][j]
+
+        colomn_sum[j] += num[i][j]
+
+        total_sum += num[i][j]
+
+    row_sum.append(r_sum)
+    print()
+
+print("total sum:",total_sum)
+
+print("row sum:")
+print(row_sum)
+
+print("colomn sum:")
+print(colomn_sum)
+
+print("Maximum value:", mx)
+
+print("minimum value:", mn)
+
+if r == c:
+    print("margin sum:", margin_sum)
+
+
+transpose = []
+
+for j in range(c):
+     
+    val = []
+
+    for i in range(r):
+        val.append(num[i][j])
+
+    transpose.append(val)
+
+
+for i in range(len(transpose)):
+
+    for j in range(len(transpose[i])):
+        print(transpose[i][j], end=" ")
+
+    print()
