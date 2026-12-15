@@ -426,93 +426,156 @@
 
 
 
-# matrix operation using nested loop
+# # matrix operation using nested loop
 
 
-r = int(input("enter row: "))
+# r = int(input("enter row: "))
 
-c = int(input("enter colomn: "))
+# c = int(input("enter colomn: "))
 
-num = []
+# num = []
 
-for i in range(r):
-    row = []
-    for j in range(c):
-        x = int(input())
-        row.append(x)
+# for i in range(r):
+#     row = []
+#     for j in range(c):
+#         x = int(input())
+#         row.append(x)
 
-    num.append(row)
+#     num.append(row)
 
-total_sum = 0
+# total_sum = 0
 
-row_sum = []
+# row_sum = []
 
-colomn_sum = [0] * c
+# colomn_sum = [0] * c
 
-mx = float('-inf')
+# mx = float('-inf')
 
-mn = float('inf')
+# mn = float('inf')
 
-margin_sum = 0
+# margin_sum = 0
 
-for i in range(len(num)):
+# for i in range(len(num)):
 
-    r_sum = 0
+#     r_sum = 0
 
-    for j in range(len(num[i])):
+#     for j in range(len(num[i])):
 
-        print(num[i][j], end=" ")
+#         print(num[i][j], end=" ")
 
-        if mn > num[i][j]:
-            mn = num[i][j]
+#         if mn > num[i][j]:
+#             mn = num[i][j]
 
-        if mx < num[i][j]:
-            mx = num[i][j]
+#         if mx < num[i][j]:
+#             mx = num[i][j]
 
-        if r == c:
-            if i == j:
-                margin_sum += num[i][j]
+#         if r == c:
+#             if i == j:
+#                 margin_sum += num[i][j]
 
-        r_sum += num[i][j]
+#         r_sum += num[i][j]
 
-        colomn_sum[j] += num[i][j]
+#         colomn_sum[j] += num[i][j]
 
-        total_sum += num[i][j]
+#         total_sum += num[i][j]
 
-    row_sum.append(r_sum)
-    print()
+#     row_sum.append(r_sum)
+#     print()
 
-print("total sum:",total_sum)
+# print("total sum:",total_sum)
 
-print("row sum:")
-print(row_sum)
+# print("row sum:")
+# print(row_sum)
 
-print("colomn sum:")
-print(colomn_sum)
+# print("colomn sum:")
+# print(colomn_sum)
 
-print("Maximum value:", mx)
+# print("Maximum value:", mx)
 
-print("minimum value:", mn)
+# print("minimum value:", mn)
 
-if r == c:
-    print("margin sum:", margin_sum)
+# if r == c:
+#     print("margin sum:", margin_sum)
 
 
-transpose = []
+# transpose = []
 
-for j in range(c):
+# for j in range(c):
      
-    val = []
+#     val = []
 
-    for i in range(r):
-        val.append(num[i][j])
+#     for i in range(r):
+#         val.append(num[i][j])
 
-    transpose.append(val)
+#     transpose.append(val)
 
 
-for i in range(len(transpose)):
+# for i in range(len(transpose)):
 
-    for j in range(len(transpose[i])):
-        print(transpose[i][j], end=" ")
+#     for j in range(len(transpose[i])):
+#         print(transpose[i][j], end=" ")
 
-    print()
+#     print()
+
+
+
+
+
+
+
+
+
+
+
+
+# merge and sort two list
+
+
+list1 = [1, 2, 3, 4, 5]
+
+list2 = [4, 5, 6, 7, 8]
+
+list3 = list1 + list2
+
+print(list3)
+
+list3.sort()
+
+print("after sort in accending:")
+print(list3)
+
+list3.sort(reverse=True)
+
+print("decending order:")
+print(list3)
+
+unq = []
+
+for x in list3:
+    if x not in unq:
+        unq.append(x)
+
+print("after removing duplicate:")
+print(unq)
+
+common_ele = []
+
+for x in list1:
+    if x in list2 and x not in common_ele:
+        common_ele.append(x)
+
+print("Common elements:")
+print(common_ele)
+
+unq_ele = []
+
+for x in list1:
+    if x not in list2 and x not in unq_ele:
+        unq_ele.append(x)
+
+for x in list2:
+    if x not in list1 and x not in unq_ele:
+        unq_ele.append(x)
+
+print("appears only one of them")
+print(unq_ele)
