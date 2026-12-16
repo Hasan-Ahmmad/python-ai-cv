@@ -528,54 +528,114 @@
 
 
 
-# merge and sort two list
+# # merge and sort two list
 
 
-list1 = [1, 2, 3, 4, 5]
+# list1 = [1, 2, 3, 4, 5]
 
-list2 = [4, 5, 6, 7, 8]
+# list2 = [4, 5, 6, 7, 8]
 
-list3 = list1 + list2
+# list3 = list1 + list2
 
-print(list3)
+# print(list3)
 
-list3.sort()
+# list3.sort()
 
-print("after sort in accending:")
-print(list3)
+# print("after sort in accending:")
+# print(list3)
 
-list3.sort(reverse=True)
+# list3.sort(reverse=True)
 
-print("decending order:")
-print(list3)
+# print("decending order:")
+# print(list3)
 
-unq = []
+# unq = []
 
-for x in list3:
-    if x not in unq:
-        unq.append(x)
+# for x in list3:
+#     if x not in unq:
+#         unq.append(x)
 
-print("after removing duplicate:")
-print(unq)
+# print("after removing duplicate:")
+# print(unq)
 
-common_ele = []
+# common_ele = []
 
-for x in list1:
-    if x in list2 and x not in common_ele:
-        common_ele.append(x)
+# for x in list1:
+#     if x in list2 and x not in common_ele:
+#         common_ele.append(x)
 
-print("Common elements:")
-print(common_ele)
+# print("Common elements:")
+# print(common_ele)
 
-unq_ele = []
+# unq_ele = []
 
-for x in list1:
-    if x not in list2 and x not in unq_ele:
-        unq_ele.append(x)
+# for x in list1:
+#     if x not in list2 and x not in unq_ele:
+#         unq_ele.append(x)
 
-for x in list2:
-    if x not in list1 and x not in unq_ele:
-        unq_ele.append(x)
+# for x in list2:
+#     if x not in list1 and x not in unq_ele:
+#         unq_ele.append(x)
 
-print("appears only one of them")
-print(unq_ele)
+# print("appears only one of them")
+# print(unq_ele)
+
+
+
+
+
+
+
+
+
+
+
+# student marks management system
+
+
+n = int(input("number of students: "))
+
+name = []
+mark = []
+
+failed = 0
+
+for i in range(n):
+    nm = input("name: ")
+    name.append(nm)
+
+    mrk = []
+    for j in range(3):
+        mk = int(input("mark: "))
+        mrk.append(mk)
+
+    flag = False
+    for mk in mrk:
+        if mk < 33:
+            flag = True
+    
+    if flag:
+        failed += 1
+
+    mark.append(mrk)
+
+total = []
+
+avg = []
+
+for i in range(n):
+    total.append(sum(mark[i]))
+    avg.append(total[i]/3)
+
+
+
+print("highest total: ", max(total))
+
+print("lowest total: ", min(total))
+
+print("class average: ", sum(total)/n)
+
+print("passed: ", n - failed)
+
+print("failed: ", failed)
+
