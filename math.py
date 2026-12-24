@@ -25,3 +25,19 @@ l2 = np.linalg.norm(A, ord=2)
 
 print("L1 form:", l1)
 print("L2 form:", l2)
+
+
+# dot product
+
+print("dot product ", np.dot(A, B))
+
+
+# cosine similarity
+
+cs = np.dot(A, B)/l1*l2
+print("cosine similarity:", cs)
+
+
+# cross product
+
+print("Cross product:", np.cross(A,B))
