@@ -1,37 +1,74 @@
-# tuple analyzer
+# # tuple analyzer
+
+# num = []
+
+# for i in range(10):
+#     nm = int(input())
+#     num.append(nm)
+
+# num = tuple(num)
+
+# print(num)
+
+# print("length:", len(num))
+
+# print("first:", num[0])
+
+# print("last:", num[-1])
+
+# print("max:", max(num))
+
+# print("min:", min(num))
+
+# print("sum:", sum(num))
+
+# print("avg:", sum(num)/len(sum))
+
+# cnt_even = cnt_odd = 0
+
+# for x in num:
+#     if x % 2 == 0:
+#         cnt_even += 1
+#     else:
+#         cnt_odd += 1
+
+# print("even:", cnt_even)
+
+# print("odd:", cnt_odd)
+
+
+
+
+
+
+
+
+
+
+# tuple slicing
 
 num = []
 
 for i in range(10):
-    nm = int(input())
-    num.append(nm)
+    a = int(input())
+    num.append(a)
 
 num = tuple(num)
 
-print(num)
+print("First 5 elements:")
+print(num[:5])
 
-print("length:", len(num))
+print("Last 5 elements:")
+print(num[5:])
 
-print("first:", num[0])
+print("even indexes: ")
+print(num[::2])
 
-print("last:", num[-1])
+print("reverse:")
+print(num[::-1])
 
-print("max:", max(num))
+print("Every second element:")
+print(num[::2])
 
-print("min:", min(num))
-
-print("sum:", sum(num))
-
-print("avg:", sum(num)/len(sum))
-
-cnt_even = cnt_odd = 0
-
-for x in num:
-    if x % 2 == 0:
-        cnt_even += 1
-    else:
-        cnt_odd += 1
-
-print("even:", cnt_even)
-
-print("odd:", cnt_odd)
+print("middle elements:")
+print(num[4:6])
