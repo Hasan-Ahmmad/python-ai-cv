@@ -156,24 +156,30 @@ student =(
 mark = []
 avg = []
 
-for i in range(len(student)):
-    sm = 0
-    for j in range(len(student[i])):
-        print(student[i][j])
+for s in student:
+    name = s[0]
+    mk = s[1:]
 
-        if j != 0:
-            sm += student[i][j]
+    mark.append(sum(mk))
+    avg.append(sum(mk)/len(mk))
 
-    mark.append(sm)
-    avg.append(sm/2)
+    print("student name:", name)
+    print("marks:", mk)
+    print("total mark:", sum(mk))
+    print("average:", sum(mk)/len(mk))
+    print()
+
+    
 
 print("highest mark:", max(mark))
 print("highest mark got:", end=" ")
 print(student[mark.index(max(mark))][0])
+print()
 
 print("lowest mark:", min(mark))
 print("lowest mark got:", end=" ")
 print(student[mark.index(min(mark))][0])
+print()
 
 print("class average:", sum(avg)/len(student))
 
