@@ -144,44 +144,94 @@
 
 
 
-# nested tuple analyzer
+# # nested tuple analyzer
 
-student =(
-    ("Rahim", 85, 90),
-    ("Karim", 78, 88),
-    ("Sakib", 92, 95),
-    ("Hasan", 80, 75)
-)
+# student =(
+#     ("Rahim", 85, 90),
+#     ("Karim", 78, 88),
+#     ("Sakib", 92, 95),
+#     ("Hasan", 80, 75)
+# )
 
-mark = []
-avg = []
+# mark = []
+# avg = []
 
-for s in student:
-    name = s[0]
-    mk = s[1:]
+# for s in student:
+#     name = s[0]
+#     mk = s[1:]
 
-    mark.append(sum(mk))
-    avg.append(sum(mk)/len(mk))
+#     mark.append(sum(mk))
+#     avg.append(sum(mk)/len(mk))
 
-    print("student name:", name)
-    print("marks:", mk)
-    print("total mark:", sum(mk))
-    print("average:", sum(mk)/len(mk))
-    print()
+#     print("student name:", name)
+#     print("marks:", mk)
+#     print("total mark:", sum(mk))
+#     print("average:", sum(mk)/len(mk))
+#     print()
 
     
 
-print("highest mark:", max(mark))
-print("highest mark got:", end=" ")
-print(student[mark.index(max(mark))][0])
+# print("highest mark:", max(mark))
+# print("highest mark got:", end=" ")
+# print(student[mark.index(max(mark))][0])
+# print()
+
+# print("lowest mark:", min(mark))
+# print("lowest mark got:", end=" ")
+# print(student[mark.index(min(mark))][0])
+# print()
+
+# print("class average:", sum(avg)/len(student))
+
+
+
+
+
+
+
+
+
+
+
+# merge & compare tuple
+
+A = (1, 2, 3, 4, 5, 6)
+B = (4, 5, 6, 7, 8, 9)
+
+C = A + B
+print(C)
+
+unq = []
+for i in C:
+    if i not in unq:
+        unq.append(i)
+
+unq = tuple(unq)
+print("all unique elements:")
+print(unq)
+
+print("Common element:")
+for i in A:
+    if i in B:
+        print(i, end=", ")
+
 print()
 
-print("lowest mark:", min(mark))
-print("lowest mark got:", end=" ")
-print(student[mark.index(min(mark))][0])
+
+print("element only in A:")
+for i in A:
+    if i not in B:
+        print(i, end=", ")
 print()
 
-print("class average:", sum(avg)/len(student))
+print("element only in B:")
+for i in B:
+    if i not in A:
+        print(i, end=", ")
+print()
 
 
-
+if set(A) == set(B):
+    print("both tuple have same elements")
+else:
+    print("both tuple dont have same elements")
