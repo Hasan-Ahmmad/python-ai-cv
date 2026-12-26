@@ -45,7 +45,45 @@
 
 
 
-# tuple slicing
+# # tuple slicing
+
+# num = []
+
+# for i in range(10):
+#     a = int(input())
+#     num.append(a)
+
+# num = tuple(num)
+
+# print("First 5 elements:")
+# print(num[:5])
+
+# print("Last 5 elements:")
+# print(num[5:])
+
+# print("even indexes: ")
+# print(num[::2])
+
+# print("reverse:")
+# print(num[::-1])
+
+# print("Every second element:")
+# print(num[::2])
+
+# print("middle elements:")
+# print(num[4:6])
+
+
+
+
+
+
+
+
+
+
+
+# search & frequency
 
 num = []
 
@@ -55,20 +93,20 @@ for i in range(10):
 
 num = tuple(num)
 
-print("First 5 elements:")
-print(num[:5])
+a = int(input("target number:"))
 
-print("Last 5 elements:")
-print(num[5:])
+if a in num:
+    print(a,"exist in num")
 
-print("even indexes: ")
-print(num[::2])
+    print("occurence:")
+    print(num.count(a))
 
-print("reverse:")
-print(num[::-1])
+    print("First occurence:")
+    print(num.index(a))
 
-print("Every second element:")
-print(num[::2])
+    print("last occurence:")
+    print(len(num)-1 - num[::-1].index(a))
 
-print("middle elements:")
-print(num[4:6])
+else:
+    print(a,"not found in tuple")
+    
