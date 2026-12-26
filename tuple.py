@@ -120,17 +120,62 @@
 
 
 
-# tuple modification
+# # tuple modification
 
-num = (10, 20, 30, 40, 50)
+# num = (10, 20, 30, 40, 50)
 
-num = list(num)
+# num = list(num)
 
-num[1] = 100
-num[-1] = 500
-num.insert(2,25)
-num.remove(30)
+# num[1] = 100
+# num[-1] = 500
+# num.insert(2,25)
+# num.remove(30)
 
-num = tuple(num)
+# num = tuple(num)
 
-print(num)
+# print(num)
+
+
+
+
+
+
+
+
+
+
+# nested tuple analyzer
+
+student =(
+    ("Rahim", 85, 90),
+    ("Karim", 78, 88),
+    ("Sakib", 92, 95),
+    ("Hasan", 80, 75)
+)
+
+mark = []
+avg = []
+
+for i in range(len(student)):
+    sm = 0
+    for j in range(len(student[i])):
+        print(student[i][j])
+
+        if j != 0:
+            sm += student[i][j]
+
+    mark.append(sm)
+    avg.append(sm/2)
+
+print("highest mark:", max(mark))
+print("highest mark got:", end=" ")
+print(student[mark.index(max(mark))][0])
+
+print("lowest mark:", min(mark))
+print("lowest mark got:", end=" ")
+print(student[mark.index(min(mark))][0])
+
+print("class average:", sum(avg)/len(student))
+
+
+
