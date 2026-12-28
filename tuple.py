@@ -193,45 +193,64 @@
 
 
 
-# merge & compare tuple
+# # merge & compare tuple
 
-A = (1, 2, 3, 4, 5, 6)
-B = (4, 5, 6, 7, 8, 9)
+# A = (1, 2, 3, 4, 5, 6)
+# B = (4, 5, 6, 7, 8, 9)
 
-C = A + B
-print(C)
+# C = A + B
+# print(C)
 
-unq = []
-for i in C:
-    if i not in unq:
-        unq.append(i)
+# unq = []
+# for i in C:
+#     if i not in unq:
+#         unq.append(i)
 
-unq = tuple(unq)
-print("all unique elements:")
-print(unq)
+# unq = tuple(unq)
+# print("all unique elements:")
+# print(unq)
 
-print("Common element:")
-for i in A:
-    if i in B:
-        print(i, end=", ")
+# print("Common element:")
+# for i in A:
+#     if i in B:
+#         print(i, end=", ")
 
-print()
-
-
-print("element only in A:")
-for i in A:
-    if i not in B:
-        print(i, end=", ")
-print()
-
-print("element only in B:")
-for i in B:
-    if i not in A:
-        print(i, end=", ")
-print()
+# print()
 
 
-if set(A) == set(B):
-    print("both tuple have same elements")
-else:
-    print("both tuple dont have same elements")
+# print("element only in A:")
+# for i in A:
+#     if i not in B:
+#         print(i, end=", ")
+# print()
+
+# print("element only in B:")
+# for i in B:
+#     if i not in A:
+#         print(i, end=", ")
+# print()
+
+
+# if set(A) == set(B):
+#     print("both tuple have same elements")
+# else:
+#     print("both tuple dont have same elements")
+
+
+
+
+
+
+
+
+
+# sort tuple data
+
+data = (
+    ("Rahim", 85),
+    ("Karim", 92),
+    ("Sakib", 78),
+    ("Hasan", 88),
+    ("Nabil", 95)
+)
+
