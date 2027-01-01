@@ -254,3 +254,25 @@ data = (
     ("Nabil", 95)
 )
 
+acc = sorted(data, key=lambda x: x[1])
+
+print("assending order:")
+print(acc)
+
+dcc = sorted(data, key=lambda x: x[1], reverse=True)
+
+print("desending:")
+print(dcc)
+
+alp = sorted(data, key=lambda x: x[0])
+
+print("alphabetic order:")
+print(alp)
+
+print("second highest:", dcc[1][0], ":", dcc[1][1])
+
+for name, mark in data:
+    if mark > 85:
+        print(name, mark)
+
+    
