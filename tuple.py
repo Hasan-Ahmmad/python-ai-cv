@@ -290,20 +290,22 @@
 
 num = (2, 4, 2, 6, 8, 4, 10, 6, 12, 8)
 
-unq = []
+unq = {}
 
 for i in num:
     if i not in unq:
-        unq.append(i)
+        unq[i] = 1
+    else:
+        unq[i] += 1
 
 print(tuple(unq))
 
 print("more than one appearence:")
 for i in unq:
-    if num.count(i) > 1:
+    if unq[i] > 1:
         print(i, end=" ")
 print()
 
 print("frequency:")
 for i in unq:
-    print(i, ":", num.count(i))
+    print(i, ":", unq[i])
