@@ -286,26 +286,81 @@
 
 
 
-# remove duplicate elements
+# # remove duplicate elements
 
-num = (2, 4, 2, 6, 8, 4, 10, 6, 12, 8)
+# num = (2, 4, 2, 6, 8, 4, 10, 6, 12, 8)
 
-unq = {}
+# unq = {}
 
-for i in num:
-    if i not in unq:
-        unq[i] = 1
-    else:
-        unq[i] += 1
+# for i in num:
+#     if i not in unq:
+#         unq[i] = 1
+#     else:
+#         unq[i] += 1
 
-print(tuple(unq))
+# print(tuple(unq))
 
-print("more than one appearence:")
-for i in unq:
-    if unq[i] > 1:
-        print(i, end=" ")
-print()
+# print("more than one appearence:")
+# for i in unq:
+#     if unq[i] > 1:
+#         print(i, end=" ")
+# print()
 
-print("frequency:")
-for i in unq:
-    print(i, ":", unq[i])
+# print("frequency:")
+# for i in unq:
+#     print(i, ":", unq[i])
+
+
+
+
+
+
+
+
+
+
+
+# matrix using nested tuples
+
+matrix = (
+    (1, 2, 3),
+    (4, 5, 6),
+    (7, 8, 9)
+)
+
+row_sum = [0]*len(matrix)
+col_sum = [0]*len(matrix[0])
+
+main_diag_sum = second_diag_sum = 0
+
+max_val = float('-inf')
+min_val = float('inf')
+
+for i in range(len(matrix)):
+    for j in range(len(matrix[i])):
+        print(matrix[i][j], end=" ")
+        row_sum[i] += matrix[i][j]
+        col_sum[j] += matrix[i][j]
+
+        if i == j:
+            main_diag_sum += matrix[i][j]
+        if i+j == len(matrix)-1:
+            second_diag_sum += matrix[i][j]
+        
+        if matrix[i][j] > max_val:
+            max_val = matrix[i][j]
+        if matrix[i][j] < min_val:
+            min_val = matrix[i][j]
+    print()
+
+
+for i in range(len(col_sum)):
+    print("sum of row", i+1,":", row_sum[i])
+    print("sum of colomn", i+1,":", col_sum[i])
+
+
+print("main diagonal sum:", main_diag_sum)
+print("second diagonal sum:", second_diag_sum)
+
+print("max value:", max_val)
+print("min value:", min_val)
