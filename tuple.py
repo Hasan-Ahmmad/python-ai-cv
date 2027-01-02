@@ -244,35 +244,66 @@
 
 
 
-# sort tuple data
+# # sort tuple data
 
-data = (
-    ("Rahim", 85),
-    ("Karim", 92),
-    ("Sakib", 78),
-    ("Hasan", 88),
-    ("Nabil", 95)
-)
+# data = (
+#     ("Rahim", 85),
+#     ("Karim", 92),
+#     ("Sakib", 78),
+#     ("Hasan", 88),
+#     ("Nabil", 95)
+# )
 
-acc = sorted(data, key=lambda x: x[1])
+# acc = sorted(data, key=lambda x: x[1])
 
-print("assending order:")
-print(acc)
+# print("assending order:")
+# print(acc)
 
-dcc = sorted(data, key=lambda x: x[1], reverse=True)
+# dcc = sorted(data, key=lambda x: x[1], reverse=True)
 
-print("desending:")
-print(dcc)
+# print("desending:")
+# print(dcc)
 
-alp = sorted(data, key=lambda x: x[0])
+# alp = sorted(data, key=lambda x: x[0])
 
-print("alphabetic order:")
-print(alp)
+# print("alphabetic order:")
+# print(alp)
 
-print("second highest:", dcc[1][0], ":", dcc[1][1])
+# print("second highest:", dcc[1][0], ":", dcc[1][1])
 
-for name, mark in data:
-    if mark > 85:
-        print(name, mark)
+# for name, mark in data:
+#     if mark > 85:
+#         print(name, mark)
 
     
+
+
+
+
+
+
+
+
+
+
+# remove duplicate elements
+
+num = (2, 4, 2, 6, 8, 4, 10, 6, 12, 8)
+
+unq = []
+
+for i in num:
+    if i not in unq:
+        unq.append(i)
+
+print(tuple(unq))
+
+print("more than one appearence:")
+for i in unq:
+    if num.count(i) > 1:
+        print(i, end=" ")
+print()
+
+print("frequency:")
+for i in unq:
+    print(i, ":", num.count(i))
